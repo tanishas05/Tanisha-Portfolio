@@ -109,15 +109,19 @@ function closeMenu() {
   counter.style.display = 'flex';
 
   try {
-    // api.counterapi.dev — free, no sign-up, CORS-friendly, truly global
-    // Docs: https://counterapi.dev
-    const res = await fetch('https://api.counterapi.dev/v1/tanisha-portfolio/visits/up');
+    // GoatCounter's own public JSON endpoint — uses the same GoatCounter
+    // account already tracking pageviews on this site (see the
+    // data-goatcounter script tag), so no extra service/signup needed.
+    // Docs: https://www.goatcounter.com/help/visitor-counter
+    // NOTE: requires "Allow adding visitor counts on your website" to be
+    // enabled in GoatCounter → Settings for tanishas05.goatcounter.com
+    const res = await fetch('https://tanishas05.goatcounter.com/counter/TOTAL.json');
     if (!res.ok) throw new Error('API error');
     const data = await res.json();
-    // Returns { count: N }
-    const count = data.count ?? data.value ?? data.hits;
+    // Returns { count: "1,234" } (formatted string with commas)
+    const count = data.count;
     if (count == null) throw new Error('Unexpected response shape');
-    el.textContent = Number(count).toLocaleString();
+    el.textContent = count;
   } catch {
     // Fallback: persist a local counter in localStorage
     const local = parseInt(localStorage.getItem('pv') || '0') + 1;
