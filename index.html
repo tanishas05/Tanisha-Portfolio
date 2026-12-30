@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Tanisha Sharma | Full-Stack Developer</title>
-  <meta name="description" content="Tanisha Sharma's portfolio. Full-stack projects built with React, Next.js, TypeScript, FastAPI, Supabase, and Firebase." />
+  <meta name="description" content="Tanisha Sharma's portfolio. Projects in machine learning, healthcare research, IoT, Android development, and full-stack engineering." />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Mono:wght@300;400;500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
   <style>
 :root {
@@ -563,39 +563,16 @@
       color: var(--accent);
     }
 
-    .project-img-placeholder {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 0.75rem;
-      cursor: pointer;
+    /* Project screenshots are added directly with an img src path in HTML. */
+    .project-img-area img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
     }
-
-    .project-img-placeholder .upload-icon {
-      width: 48px; height: 48px;
-      border: 1.5px dashed rgba(200,245,66,0.4);
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--accent);
-      font-size: 1.2rem;
-      transition: border-color 0.2s, background 0.2s;
-    }
-
-    .project-img-placeholder:hover .upload-icon {
-      border-color: var(--accent);
-      background: rgba(200,245,66,0.08);
-    }
-
-    .project-img-placeholder span {
-      font-size: 0.75rem;
-      color: var(--muted);
-      font-family: 'DM Mono', monospace;
-      letter-spacing: 0.06em;
-    }
-
-    .project-img-input { display: none; }
 
     .project-body { padding: 1.5rem; flex: 1; display: flex; flex-direction: column; }
 
@@ -1159,7 +1136,7 @@
     <h1 class="hero-name">Tanisha<br><span class="highlight">Sharma</span></h1>
     <p class="hero-title">Full-Stack Developer · Computer Science Student</p>
     <p class="hero-desc">
-      Computer science student at IGDTUW, New Delhi. I build responsive React and Next.js interfaces and connect them to APIs and databases.
+      Computer science student at IGDTUW, New Delhi, interested in software engineering, machine learning, and research. I build practical applications spanning web, AI, IoT, and mobile development.
     </p>
     <div class="hero-stats">
       <div class="stat">
@@ -1167,11 +1144,11 @@
         <div class="stat-label">CGPA</div>
       </div>
       <div class="stat">
-        <div class="stat-value">200+</div>
+        <div class="stat-value">336</div>
         <div class="stat-label">LeetCode Problems</div>
       </div>
       <div class="stat">
-        <div class="stat-value">2⭐️ (1425)</div>
+        <div class="stat-value">1476</div>
         <div class="stat-label">CodeChef Rating</div>
       </div>
     </div>
@@ -1319,86 +1296,97 @@
 
   <div class="projects-grid" id="projects-grid">
     <article class="project-card fade-up">
-      <div class="project-img-area" id="proj-img-3">
-        <img src="AgroSense.png" alt="AgroSense farming dashboard" loading="lazy" />
+      <div class="project-img-area">
+        <!-- Replace the image path below with your screenshot file. -->
+        <img src="breast-cancer.png" alt="Breast Cancer ER Interpretability screenshot" />
       </div>
       <div class="project-body">
         <div class="project-tags">
-          <span class="tag">Next.js</span>
-          <span class="tag">TypeScript</span>
-          <span class="tag">Supabase</span>
-          <span class="tag">Google OAuth</span>
-        </div>
-        <h3 class="project-name">AgroSense</h3>
-        <p class="project-desc">
-          A bilingual farming dashboard with crop-image analysis, location-based weather, and mandi prices. Google sign-in lets users save profiles, scan history, and alerts in Supabase. The voice assistant accepts questions in Hindi and English.
-        </p>
-        <div class="project-links">
-          <a href="https://github.com/tanishas05/AgroSense" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="AgroSense on GitHub">GitHub</a>
-          <a href="https://agro-sense-tanishas05.vercel.app/" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="Live AgroSense demo">Live demo</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="project-card fade-up">
-      <div class="project-img-area" id="proj-img-2">
-        <img src="Wordikt.png" alt="Wordikt comment analysis interface" loading="lazy" />
-      </div>
-      <div class="project-body">
-        <div class="project-tags">
-          <span class="tag">React</span>
-          <span class="tag">FastAPI</span>
+          <span class="tag">Dec 2026–Present</span>
           <span class="tag">Python</span>
           <span class="tag">scikit-learn</span>
+          <span class="tag">SHAP</span>
+          <span class="tag">Bioinformatics</span>
         </div>
-        <h3 class="project-name">Wordikt</h3>
+        <h3 class="project-name">Breast Cancer ER Interpretability</h3>
         <p class="project-desc">
-          A React and FastAPI app that scores comments across six toxicity labels. The training and evaluation dataset contains 114,912 English and Hinglish comments. The app supports live predictions, bulk PDF, CSV, and TXT uploads, and CSV exports.
+          Independent research evaluating ER-status classification models trained on GSE42568 and tested on the independent GSE7390 cohort across 22,277 shared probes. Compared logistic regression, linear SVM, random forest, and an ESR1 single-probe baseline, and studied feature stability across 100 stratified subsamples.
         </p>
         <div class="project-links">
-          <a href="https://github.com/tanishas05/toxic-comments-detector" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="Wordikt on GitHub">GitHub</a>
-          <a href="https://toxic-comments-detector.vercel.app" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="Live Wordikt demo">Live demo</a>
+          <a href="https://github.com/tanishas05/breast-cancer-er-interpretability" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="Breast Cancer ER Interpretability on GitHub">GitHub</a>
         </div>
       </div>
     </article>
 
     <article class="project-card fade-up">
-      <div class="project-img-area project-flow">
-        <ol class="project-flow-steps" aria-label="SmartFarm telemetry flow">
-          <li>ESP32</li>
-          <li>Firebase</li>
-          <li>React dashboard</li>
-        </ol>
+      <div class="project-img-area">
+        <!-- Replace the image path below with your screenshot file. -->
+        <img src="smartfarm.png" alt="SmartFarm Shield screenshot" />
       </div>
       <div class="project-body">
         <div class="project-tags">
-          <span class="tag">React</span>
-          <span class="tag">Firebase Realtime Database</span>
+          <span class="tag">Aug–Nov 2026</span>
           <span class="tag">ESP32</span>
+          <span class="tag">Arduino C++</span>
+          <span class="tag">Firebase</span>
+          <span class="tag">React</span>
         </div>
-        <h3 class="project-name">SmartFarm Shield</h3>
+        <h3 class="project-name">SmartFarm Shield — IoT Animal Husbandry</h3>
         <p class="project-desc">
-          An animal husbandry dashboard with live sensor readings and historical charts. A Firebase command queue lets users control the feeder, pump, and light, then see the execution status reported by the ESP32.
+          An IoT animal-husbandry system automating feeding, water refills, and lighting with sensor-driven ESP32 firmware and RFID access checks. Its React/Firebase dashboard provides three remote controls, sensor history, and command status.
         </p>
         <div class="project-links">
+          <a href="https://github.com/tanishas05/smartfarm-shield-main"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="project-link">
+   <i class="fab fa-github"></i> GitHub
+</a>
           <a href="#iot-showcase" class="project-link">IoT Research Showcase result</a>
         </div>
       </div>
     </article>
 
     <article class="project-card fade-up">
-      <div class="project-img-area" id="proj-img-1">
-        <img src="TrashData.png" alt="TrashData Android file cleaner" loading="lazy" />
+      <div class="project-img-area">
+        <!-- Replace the image path below with your screenshot file. -->
+        <img src="Wordikt.png" alt="Wordikt screenshot" />
       </div>
       <div class="project-body">
         <div class="project-tags">
-          <span class="tag">Android</span>
+          <span class="tag">Jun–Jul 2026</span>
+          <span class="tag">React</span>
+          <span class="tag">FastAPI</span>
+          <span class="tag">Python</span>
+          <span class="tag">scikit-learn</span>
+        </div>
+        <h3 class="project-name">Wordikt — Comment Toxicity Detector</h3>
+        <p class="project-desc">
+          An English/Hinglish toxicity detector using character-level TF-IDF and calibrated LinearSVC, trained on approximately 115K cleaned comments. Achieved 89.5% accuracy, with live predictions, harmful-word highlighting, bulk PDF/CSV/TXT analysis, and CSV export.
+        </p>
+        <div class="project-links">
+          <a href="https://github.com/tanishas05/Wordikt" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="Wordikt on GitHub">GitHub</a>
+          <a href="https://toxic-comments-detector.vercel.app" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="Live Wordikt demo">Live demo</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="project-card fade-up">
+      <div class="project-img-area">
+        <!-- Replace the image path below with your screenshot file. -->
+        <img src="TrashData.png" alt="TrashData screenshot" />
+      </div>
+      <div class="project-body">
+        <div class="project-tags">
+          <span class="tag">Feb–Apr 2026</span>
           <span class="tag">Kotlin</span>
           <span class="tag">WorkManager</span>
+          <span class="tag">Groq API</span>
+          <span class="tag">PDFBox</span>
         </div>
-        <h3 class="project-name">TrashData</h3>
+        <h3 class="project-name">TrashData — Android File Cleaner</h3>
         <p class="project-desc">
-          An Android file cleaner that scans storage in the background, flags files by size and age, and groups duplicates using MD5 hashes. Keyword tagging supports PDF, DOCX, and TXT files, with offline extraction available.
+          An Android file cleaner that scans storage in the background, flags old and oversized files, and groups duplicates using MD5 hashes. Adds AI-powered keyword tagging for PDF, DOCX, and TXT files using Groq/Llama, with an offline extraction fallback.
         </p>
         <div class="project-links">
           <a href="https://github.com/tanishas05/TrashData" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="TrashData on GitHub">GitHub</a>
@@ -1461,6 +1449,17 @@
         <span class="skill-pill">Data Structures</span>
         <span class="skill-pill">Algorithms</span>
         <span class="skill-pill">Competitive Programming</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <div class="skill-group-title">Machine Learning &amp; AI</div>
+      <div class="skill-pills">
+        <span class="skill-pill">XGBoost</span>
+        <span class="skill-pill">LinearSVC</span>
+        <span class="skill-pill">TF-IDF</span>
+        <span class="skill-pill">SHAP</span>
+        <span class="skill-pill">Llama</span>
+        <span class="skill-pill">Groq API</span>
       </div>
     </div>
     <div class="skill-group">
@@ -1542,14 +1541,14 @@
     <div class="achievement-card">
       <div class="achievement-icon">📊</div>
       <div class="achievement-text">
-        <strong>CodeChef Rating: 1425(2⭐️)</strong>
+        <strong>CodeChef Rating: 1476</strong>
         Active competitive programmer across platforms.
       </div>
     </div>
     <div class="achievement-card">
       <div class="achievement-icon">🧩</div>
       <div class="achievement-text">
-        <strong>200+ Problems Solved — LeetCode</strong>
+        <strong>336 Problems Solved — LeetCode</strong>
         Consistent algorithmic problem-solver.
       </div>
     </div>
@@ -1604,7 +1603,7 @@
 
 <!-- ─── FOOTER ─── -->
 <footer>
-  <span>© 2025 Tanisha Sharma · IGDTUW, New Delhi</span>
+  <span>© 2026 Tanisha Sharma · IGDTUW, New Delhi</span>
   <div class="visitor-counter">
     <span class="visitor-dot"></span>
     <span id="visitor-count">—</span> visits
@@ -1629,6 +1628,10 @@
       <input type="text" id="new-proj-tags" placeholder="React, Python, API..." />
     </div>
     <div class="form-group">
+      <label>Project Image Path</label>
+      <input type="text" id="new-proj-image" placeholder="images/my-project.png" />
+    </div>
+    <div class="form-group">
       <label>GitHub URL</label>
       <input type="url" id="new-proj-github" placeholder="https://github.com/..." />
     </div>
@@ -1649,16 +1652,6 @@
   }, { threshold: 0.1 });
   document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
 
-  // ── PROJECT IMAGE UPLOAD ──
-  function setProjectImage(input, containerId) {
-    if (!input.files[0]) return;
-    const reader = new FileReader();
-    reader.onload = (e) => {
-      const container = document.getElementById(containerId);
-      container.innerHTML = `<img src="${e.target.result}" alt="Project screenshot" />`;
-    };
-    reader.readAsDataURL(input.files[0]);
-  }
 
   // ── ADD PROJECT MODAL ──
   function openModal() { document.getElementById('project-modal').classList.add('active'); }
@@ -1670,14 +1663,13 @@
     const name = document.getElementById('new-proj-name').value.trim();
     const desc = document.getElementById('new-proj-desc').value.trim();
     const tagsRaw = document.getElementById('new-proj-tags').value.trim();
+    const imagePath = document.getElementById('new-proj-image').value.trim();
     const github = document.getElementById('new-proj-github').value.trim();
     const live = document.getElementById('new-proj-live').value.trim();
 
     if (!name) { alert('Please enter a project name.'); return; }
 
     projectCount++;
-    const imgId = `proj-img-${projectCount}`;
-    const fileId = `file-proj-${projectCount}`;
 
     const tags = tagsRaw
       ? tagsRaw.split(',').map(t => `<span class="tag">${t.trim()}</span>`).join('')
@@ -1686,13 +1678,8 @@
     const card = document.createElement('div');
     card.className = 'project-card fade-up';
     card.innerHTML = `
-      <div class="project-img-area" id="${imgId}">
-        <div class="project-img-placeholder" onclick="document.getElementById('${fileId}').click()">
-          <div class="upload-icon">＋</div>
-          <span>add project screenshot</span>
-        </div>
-        <input type="file" id="${fileId}" class="project-img-input" accept="image/*"
-          onchange="setProjectImage(this, '${imgId}')"/>
+      <div class="project-img-area">
+        ${imagePath ? `<img src="${imagePath}" alt="${name} screenshot" />` : ''}
       </div>
       <div class="project-body">
         <div class="project-tags">${tags}</div>
@@ -1711,7 +1698,7 @@
     setTimeout(() => card.classList.add('visible'), 50);
 
     // Reset form
-    ['new-proj-name','new-proj-desc','new-proj-tags','new-proj-github','new-proj-live']
+    ['new-proj-name','new-proj-desc','new-proj-tags','new-proj-image','new-proj-github','new-proj-live']
       .forEach(id => document.getElementById(id).value = '');
 
     closeModal();
